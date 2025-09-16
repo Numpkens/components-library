@@ -1,35 +1,47 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
 import './App.css'
+
+// Import your new components from their folders
+import Badge from './components/Badge'
+import Banner from './components/Banner'
+import Card from './components/Card'
+import Testimonal from './components/Testimonal'
+import Toast from './components/Toast'
+import Tooltip from './components/Tooltip'
+
 
 function App() {
   const [count, setCount] = useState(0)
-
+  
   return (
-    <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
-  )
+    <div>
+      {/* Render your new components here! */}
+      <Badge text="New" type="success" />
+      <Badge text="Limited" type="warning" />
+      <Badge text="Out of Stock" type="error" />
+      <Badge text="Beta" type="info" />
+
+      {/* Success Banner */}
+      <Banner type="success" text="Congratulations!">
+        <p style={{ margin: 0 }}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid pariatur, ipsum similique veniam.</p>
+      </Banner>
+
+      {/* Attention Banner */}
+      <Banner type="attention" text="Attention">
+        <p style={{ margin: 0 }}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid pariatur, ipsum similique veniam quo totam eius aperiam dolorum.</p>
+      </Banner>
+
+      {/* Error Banner */}
+      <Banner type="error" text="There is a problem with your application">
+        <p style={{ margin: 0 }}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid pariatur, ipsum similique veniam quo totam eius aperiam dolorum.</p>
+      </Banner>
+
+      {/* Info Banner */}
+      <Banner type="info" text="Update available">
+        <p style={{ margin: 0 }}>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid pariatur, ipsum similique veniam.</p>
+      </Banner>
+    </div>
+  );
 }
 
-export default App
+export default App;
