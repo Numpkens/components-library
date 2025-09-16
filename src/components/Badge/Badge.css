@@ -1,0 +1,33 @@
+/* Base styles for all badges */
+.badge {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 12px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Styles for a success badge */
+.badge-success {
+  background-color: #4CAF50;
+  /* Green */
+}
+
+/* Styles for a warning badge */
+.badge-warning {
+  background-color: #ff9800;
+  /* Orange */
+}
+
+/* Styles for an error badge */
+.badge-error {
+  background-color: #f44336;
+  /* Red */
+}
+
+/* Styles for an info badge */
+.badge-info {
+  background-color: #2196F3;
+  /* Blue */
+}

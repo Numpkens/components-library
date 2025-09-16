@@ -5,4 +5,10 @@ import React from "react";
 
 export default function Testimonial({ quote, author }) {
   // return a div with styles and text
+  return (
+  // Use inline styles for easier maintence of the code.
+    <div style = {{backgroundColor: color, padding: '4px 8px', borderRadius: '12px', color: 'white' }}>
+      {text}
+    </div>
+  )
 }
